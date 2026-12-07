@@ -1,0 +1,29 @@
+\documentclass[11pt]{letter}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{hyperref}
+\signature{Quang-Vinh Dang\\British University Vietnam}
+\address{Quang-Vinh Dang\\British University Vietnam\\Hung Yen, Vietnam\\\href{mailto:vinh.dq4@buv.edu.vn}{vinh.dq4@buv.edu.vn}\\ORCID 0000-0002-3877-8024}
+\date{\today}
+\begin{document}
+\begin{letter}{The Editor-in-Chief\\Expert Systems with Applications}
+\opening{Dear Editor,}
+
+I am pleased to submit the manuscript entitled \emph{``Examination before attraction: lifelong affinities and detection-adjusted item appeal for recommendation under randomised exposure''} for consideration as a research article in \emph{Expert Systems with Applications}. The manuscript is transferred from \emph{Knowledge-Based Systems} through Elsevier's article transfer service.
+
+Deployed recommender systems learn from logs that their own policy produced, so a click mixes whether an item was noticed with whether it appealed. The manuscript addresses a practical question for such systems: how to predict users' responses to items placed at random, using only data logged before the random exposure began. It contributes two components that can be added to an existing recommender:
+\begin{itemize}
+\item \textbf{LEAF} summarises each user's long-term, exposure-conditional click behaviour on tags, authors and music into lifelong affinity channels that feed a graph recommender.
+\item \textbf{DAX} carries the separation of detection from occupancy used in ecology, and of examination from attraction used in click models, into recommendation: it factorises a click into user examination, scenario examination and item attractiveness, fits the factors by expectation-maximisation, and adds the item score to any backbone.
+\end{itemize}
+
+The evaluation on the KuaiRand short-video data uses a strict temporal protocol: training uses only data before a cut-off, and validation and test use only the randomised-exposure log after it. Against thirteen comparators, including published debiasing estimators (IPS, doubly robust, MRDR, NAVIP), lifelong deep models (DIN, SIM) and their DAX variants, the combined model ranks first on six ranking metrics. Split-level tests with Holm correction, controls that switch off examination or shuffle the lifelong statistics, matched-capacity and re-seeded baselines, and a replication on a second KuaiRand subset show where the gains come from and where the evidence is weaker. The limitations, including the single platform, are stated explicitly.
+
+The work fits the scope of \emph{Expert Systems with Applications}: it combines domain knowledge from click models and ecological detection models with a learning-based recommender, and it targets a deployed application in which exposure decisions shape the training data. The code that reproduces every experiment will be released publicly; the link is given on the title page and withheld from the anonymised manuscript.
+
+This manuscript is original, has not been published previously, and is not under consideration for publication elsewhere. AI-assisted tools were used to support the writing; the author reviewed and edited all content and takes full responsibility for the manuscript.
+
+Thank you for considering this submission.
+
+\closing{Yours sincerely,}
+\end{letter}
+\end{document}
